@@ -1,1 +1,2 @@
-﻿Console.WriteLine("Application started");
+
+Console.WriteLine("Application started successfully");
